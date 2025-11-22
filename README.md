@@ -1,0 +1,1 @@
+# -resim_nobg_bot
